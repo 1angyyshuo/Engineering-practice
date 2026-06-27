@@ -1,0 +1,23 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "litequery-backend",
+      "runtimeExecutable": "/Users/beyondreamer/Code/text2sql/litequery/.venv/bin/python",
+      "runtimeArgs": ["-m", "litequery.main"],
+      "port": 8000,
+      "cwd": "backend",
+      "env": {
+        "LITEQUERY_DATA_DIR": "/Users/beyondreamer/Code/text2sql/litequery/backend/data",
+        "LITEQUERY_MOCK_MODEL": "true"
+      }
+    },
+    {
+      "name": "litequery-frontend",
+      "runtimeExecutable": "yarn",
+      "runtimeArgs": ["dev"],
+      "port": 5173,
+      "cwd": "frontend"
+    }
+  ]
+}
